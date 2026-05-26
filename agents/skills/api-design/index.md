@@ -1,0 +1,47 @@
+# Api Design
+
+API design, interface design, and contract-first development
+
+## Skills in this category
+
+- [adaptyv](./adaptyv/SKILL.md)
+- [adversarial-reviewer](./adversarial-reviewer/SKILL.md)
+- [api-and-interface-design](./api-and-interface-design/SKILL.md)
+- [api-test-suite-builder](./api-test-suite-builder/SKILL.md)
+- [benchling-integration](./benchling-integration/SKILL.md)
+- [bioservices](./bioservices/SKILL.md)
+- [brand-guidelines](./brand-guidelines/SKILL.md)
+- [content-humanizer](./content-humanizer/SKILL.md)
+- [context-engineering](./context-engineering/SKILL.md)
+- [contract-and-proposal-writer](./contract-and-proposal-writer/SKILL.md)
+- [coverage](./coverage/SKILL.md)
+- [database-lookup](./database-lookup/SKILL.md)
+- [depmap](./depmap/SKILL.md)
+- [deprecation-and-migration](./deprecation-and-migration/SKILL.md)
+- [fluidsim](./fluidsim/SKILL.md)
+- [focused-fix](./focused-fix/SKILL.md)
+- [full-page-screenshot](./full-page-screenshot/SKILL.md)
+- [glycoengineering](./glycoengineering/SKILL.md)
+- [google-workspace-cli](./google-workspace-cli/SKILL.md)
+- [incremental-implementation](./incremental-implementation/SKILL.md)
+- [kubernetes-operator](./kubernetes-operator/SKILL.md)
+- [labarchive-integration](./labarchive-integration/SKILL.md)
+- [lamindb](./lamindb/SKILL.md)
+- [ma-playbook](./ma-playbook/SKILL.md)
+- [mcp-server-builder](./mcp-server-builder/SKILL.md)
+- [migration-architect](./migration-architect/SKILL.md)
+- [paper-lookup](./paper-lookup/SKILL.md)
+- [parallel-web](./parallel-web/SKILL.md)
+- [polars-bio](./polars-bio/SKILL.md)
+- [pr-review-expert](./pr-review-expert/SKILL.md)
+- [pricing-strategy](./pricing-strategy/SKILL.md)
+- [pymatgen](./pymatgen/SKILL.md)
+- [pysam](./pysam/SKILL.md)
+- [remember](./remember/SKILL.md)
+- [slo-architect](./slo-architect/SKILL.md)
+- [spec-driven-workflow](./spec-driven-workflow/SKILL.md)
+- [sql-database-assistant](./sql-database-assistant/SKILL.md)
+- [to-prd](./to-prd/SKILL.md)
+- [usfiscaldata](./usfiscaldata/SKILL.md)
+
+**Total skills**: 39

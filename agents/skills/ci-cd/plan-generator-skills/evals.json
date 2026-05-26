@@ -1,0 +1,74 @@
+{
+  "skill_name": "plan-md-generator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm starting a new web app project. It's a task management tool for small teams, built with Next.js 14, Supabase, and Tailwind. I want to generate a plan.md for it.",
+      "expected_output": "A complete plan.md file with all 16 sections filled in, including AI assistant context (section 7), task breakdown for at least M0 setup milestone, decision log capturing tech stack choices, and a risk register.",
+      "expectations": [
+        "plan.md file is created and saved to output",
+        "File contains all 16 sections",
+        "Section 3 includes Next.js 14, Supabase, and Tailwind",
+        "Section 7 (AI Assistant Context) contains critical rules and codebase navigation guidance",
+        "Section 10 has atomic tasks for at least one milestone",
+        "Section 11 has at least one decision log entry",
+        "Section 12 has at least one risk entry"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Help me create a plan for a Python CLI tool that scrapes product prices from e-commerce sites and saves them to a CSV. Solo project, no deadline.",
+      "expected_output": "A plan.md tailored to a CLI tool (not web app) with appropriate sections, Python-specific conventions, CLI-appropriate architecture, and realistic task breakdown for a solo developer.",
+      "expectations": [
+        "plan.md is generated and saved",
+        "Section 3 correctly identifies Python as the stack",
+        "Section 4 architecture is appropriate for a CLI tool (not web-focused)",
+        "Section 6 includes Python naming conventions (snake_case, etc)",
+        "Section 8 scope list is realistic for a solo CLI project",
+        "Section 9 milestones are reasonable without hard deadline dates",
+        "Section 7 AI context mentions CLI entry point file"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Generate a plan.md for a Google Apps Script project that automates invoice generation from a Google Sheet. It sends invoices via Gmail and stores records back to Sheets.",
+      "expected_output": "plan.md that captures GAS-specific context including Sheets/Gmail integration, GAS deployment model (no local server, web app or add-on), GAS limitations, and appropriate testing strategy for script-based projects.",
+      "expectations": [
+        "plan.md is created",
+        "Section 3 identifies Google Apps Script as the environment",
+        "Section 4 mentions Sheets as data layer and Gmail as output channel",
+        "Section 7 AI context includes GAS-specific rules (e.g., 6 min execution limit, no npm)",
+        "Section 13 lists Google Sheets and Gmail as integrations",
+        "Section 15 deployment reflects GAS deployment (script editor / clasp, not Vercel/Docker)",
+        "Section 14 testing strategy acknowledges GAS testing limitations"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "I already have a plan.md. Here it is: [paste of minimal plan with only sections 1-3 filled]. Can you complete the missing sections?",
+      "expected_output": "Claude reads the provided plan.md, identifies missing sections (4–16), fills them in based on context in sections 1–3, and returns the updated complete file with a changelog entry noting what was added.",
+      "expectations": [
+        "Claude does not rewrite existing sections 1-3",
+        "All missing sections are added",
+        "Section 16 changelog has a new entry describing the additions",
+        "Assumptions section notes what was inferred from the partial doc",
+        "Version number is bumped in the file header"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Plan a SaaS product: a B2B inventory management system for small warehouses. Multi-tenant, subscription-based, React frontend, Node.js backend, PostgreSQL. Team of 3 devs, 4-month MVP deadline.",
+      "expected_output": "Comprehensive plan.md for a complex SaaS system with multi-tenancy considerations, 4-month milestone breakdown, team-appropriate conventions (branching strategy, PR rules), SaaS-specific risks (data isolation, billing), and a robust decision log.",
+      "expectations": [
+        "plan.md is created and presented",
+        "Section 4 includes multi-tenancy architecture consideration",
+        "Section 9 milestones fit within 4-month constraint",
+        "Section 6 includes branching and PR conventions appropriate for a 3-person team",
+        "Section 12 risk register includes data isolation and subscription/billing risks",
+        "Section 13 mentions a payment provider integration (Stripe or similar)",
+        "Section 8 MoSCoW scope list distinguishes MVP from post-MVP features",
+        "Section 11 decision log captures at least 2 major architectural decisions"
+      ]
+    }
+  ]
+}

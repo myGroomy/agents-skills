@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs (only inside skill-repo)
+skill-repo/dist/
+skill-repo/cache/
+skill-repo/*.js.map
+skill-repo/*.d.ts
+
+# Cache
+cache/
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary
+*.tmp
+.temp/
+
+# Large generated files (optional — comment out if you want these tracked)
+# agents/skills/migration-log.json
